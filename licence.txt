@@ -1,0 +1,10 @@
+LOOP SYSTEMS LISENCE
+---------------------
+
+By using ATOM Physics Basic (and other software by LOOP SYSTEMS), I agree to the following:
+
+I will use this software responcibly.
+
+---------------------
+
+© LOOP SYSTEMS and Team132. Modification of the software is permitted using mod.cs and csc.
