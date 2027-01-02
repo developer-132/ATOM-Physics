@@ -1,10 +1,23 @@
-LOOP SYSTEMS LISENCE
+LOOP SYSTEMS LICENCE v1.1
+---------------------
+
+The pronouns 'I, me, my' and other first person pronouns refer to the consumer/user.
+'The software' refers to ATOM Physics Basic.
+
 ---------------------
 
 By using ATOM Physics Basic (and other software by LOOP SYSTEMS), I agree to the following:
 
-I will use this software responsibly.
+• I will use this software responsibly.
 
+• I will give credit to LOOP Systems, Team132, or developer_132 when redistributing code or files that originate from the software.
+
+
+These terms may change in the future.
 ---------------------
 
-© LOOP SYSTEMS and Team132. Modification of the software is permitted using mod.cs and csc.exe or a seperate compiler.
+© LOOP SYSTEMS 2027.
+
+Modification, forking and redistribution of the software is permitted, as long as it is within the licence terms.
+
+(Please note that the 'LOOP Systems' that operates this licence is different to the 'Loop Systems' that appears in search engines. This LOOP Systems is a subsidiary of Team132, who work on professional tools such as ATOM Physics Basic and other software.)
